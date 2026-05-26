@@ -1,13 +1,13 @@
 class GoalsController < ApplicationController
   before_action :authenticate_user!
-   before_action :set_goal, only: %i[ show edit update destroy ]
+   before_action :set_goal, only: %i[ edit update destroy ]
 
   # GET /goals
   def index
     @goals = current_user.goals.all
   end
 
-    # GET /goals/new
+
   def new
     @goal = current_user.goals.new
   end
